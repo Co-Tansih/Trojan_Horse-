@@ -1,0 +1,9 @@
+{
+    "name": "com.ti.security_sandbox",
+    "description": "Chrome Extension to communicate with Local Sandbox Service",
+    "path": "C:\\Users\\chaud\\OneDrive\\Desktop\\ETI personal\\security_sandbox\\host\\host.bat",
+    "type": "stdio",
+    "allowed_origins": [
+        "chrome-extension://ambjaenailmonfmlgonnbbdgfjamhpib/"
+    ]
+}

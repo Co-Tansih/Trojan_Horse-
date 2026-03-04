@@ -1,0 +1,88 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  width: 320px;
+  margin: 0;
+  padding: 15px;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 2px solid #e9ecef;
+  padding-bottom: 10px;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 16px;
+  color: #2c3e50;
+}
+
+.status-box {
+  background-color: white;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+p#status-text {
+  margin: 0;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.file-info {
+  background-color: #e9ecef;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 13px;
+  word-break: break-all;
+}
+
+.file-info strong {
+  color: #495057;
+}
+
+/* Spinner Animation */
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #3498db;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Dynamic Colors */
+.text-scanning { color: #f39c12; }
+.text-safe { color: #27ae60; }
+.text-danger { color: #c0392b; }
+.border-scanning { border-left: 4px solid #f39c12; }
+.border-safe { border-left: 4px solid #27ae60; }
+.border-danger { border-left: 4px solid #c0392b; }

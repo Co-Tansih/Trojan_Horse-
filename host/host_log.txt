@@ -1,0 +1,22 @@
+2026-03-04 11:15:57,683 - INFO - Analyzing: test.exe
+2026-03-04 11:15:57,684 - WARNING - Malicious file detected based on simulated rules: test.exe
+2026-03-04 11:58:37,840 - INFO - Native Host Started.
+2026-03-04 11:58:37,841 - INFO - Received message: {'text': 'new_download', 'id': 142, 'url': 'https://drive.usercontent.google.com/download?id=1WgeEac1kFqOZXsDH2WeMXNiRrJBFzA3D&export=download&authuser=0&confirm=t&uuid=a8d91c13-402e-4069-aa0d-dcc8dbf77ab7&at=APcXIO0G9vkzhWNpc7Zif4f5pH0u:1772605710700', 'filename': '', 'mime': 'application/octet-stream', 'state': 'in_progress', 'totalBytes': 126}
+2026-03-04 11:58:37,841 - INFO - Analyzing: 
+2026-03-04 11:58:37,841 - INFO - File judged safe: 
+2026-03-04 11:58:37,841 - INFO - Sent response: {'action': 'resume', 'reason': 'safe'}
+2026-03-04 12:03:08,503 - INFO - Native Host Started.
+2026-03-04 12:03:08,503 - INFO - Received message: {'text': 'new_download', 'id': 143, 'url': 'https://drive.usercontent.google.com/download?id=1WgeEac1kFqOZXsDH2WeMXNiRrJBFzA3D&export=download&authuser=0&confirm=t&uuid=c08dfbfa-ce06-445a-8ef0-93d2bfc4f312&at=APcXIO1r1PlaXH_NGcnvWo882F9I:1772605980933', 'filename': 'test_trojan (4).exe', 'mime': 'application/x-msdownload', 'state': 'in_progress', 'totalBytes': 126}
+2026-03-04 12:03:08,503 - INFO - Analyzing: test_trojan (4).exe
+2026-03-04 12:03:08,503 - WARNING - Malicious file detected based on simulated rules: test_trojan (4).exe
+2026-03-04 12:03:08,503 - INFO - Sent response: {'action': 'cancel', 'reason': 'suspicious_extension'}
+2026-03-04 12:04:04,769 - INFO - Native Host Started.
+2026-03-04 12:04:04,770 - INFO - Received message: {'text': 'new_download', 'id': 144, 'url': 'https://drive.usercontent.google.com/download?id=1WgeEac1kFqOZXsDH2WeMXNiRrJBFzA3D&export=download&authuser=0&confirm=t&uuid=ae400558-900c-433f-bdce-49d84b8d0d0e&at=APcXIO0_CaVemUXkqWgW0TmII5fX:1772606036324', 'filename': 'test_trojan (4).exe', 'mime': 'application/x-msdownload', 'state': 'in_progress', 'totalBytes': 126}
+2026-03-04 12:04:04,770 - INFO - Analyzing: test_trojan (4).exe
+2026-03-04 12:04:04,770 - WARNING - Malicious file detected based on simulated rules: test_trojan (4).exe
+2026-03-04 12:04:04,770 - INFO - Sent response: {'action': 'cancel', 'reason': 'suspicious_extension'}
+2026-03-04 12:31:17,978 - INFO - Native Host Started.
+2026-03-04 12:31:17,979 - INFO - Received message: {'text': 'new_download', 'id': 145, 'url': 'https://api86o.ilovepdf.com/v1/download/rq60cgkbddf2mt9n5tAh43vbptj9kkvp3lb0s9qz39s6s2dfl2pyq4z3vgh70tcd8my337fjffnAtghxkb8739phw8nAp6x68Aghjmmrpzmmxypc0qAttqrngsys9qn53Af86mh2hkbrn6nybggj4mdvp7s22qjzp0qyvxlcqr7hslApcqAq', 'filename': '17-32_CPP_Diary Grp-8.docx', 'mime': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', 'state': 'in_progress', 'totalBytes': 113907}
+2026-03-04 12:31:17,979 - INFO - Analyzing: 17-32_cpp_diary grp-8.docx
+2026-03-04 12:31:17,979 - INFO - File judged safe: 17-32_cpp_diary grp-8.docx
+2026-03-04 12:31:17,979 - INFO - Sent response: {'action': 'resume', 'reason': 'safe'}

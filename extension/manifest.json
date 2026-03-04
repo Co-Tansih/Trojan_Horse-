@@ -1,0 +1,23 @@
+{
+    "manifest_version": 3,
+    "name": "Download Security Orchestrator",
+    "version": "1.0",
+    "description": "Intercepts downloads and routes them to a local sandbox for analysis.",
+    "permissions": [
+        "downloads",
+        "nativeMessaging",
+        "notifications"
+    ],
+    "icons": {
+        "16": "icon.png",
+        "48": "icon.png",
+        "128": "icon.png"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Security Sandbox Status"
+    },
+    "background": {
+        "service_worker": "background.js"
+    }
+}

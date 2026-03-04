@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Security Sandbox Status</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="icon.png" alt="Shield Icon" class="icon">
+      <h2>Sandbox Status</h2>
+    </div>
+    
+    <div id="status-container" class="status-box">
+      <div id="spinner" class="spinner hidden"></div>
+      <p id="status-text">Ready. Waiting for downloads...</p>
+    </div>
+    
+    <div id="file-info" class="file-info hidden">
+      <strong>File:</strong> <span id="filename">N/A</span><br>
+      <strong>Verdict:</strong> <span id="verdict">Pending...</span>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
